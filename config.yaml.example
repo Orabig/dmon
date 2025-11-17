@@ -1,0 +1,25 @@
+servers:
+  - name: "Web Server 1"
+    host: "192.168.1.10"
+    port: 22
+    user: "admin"
+    key_path: "~/.ssh/id_rsa"
+    log_files:
+      - "/var/log/nginx/access.log"
+      - "/var/log/nginx/error.log"
+
+  - name: "App Server 1"
+    host: "192.168.1.20"
+    port: 22
+    user: "admin"
+    key_path: "~/.ssh/id_rsa"
+    log_files:
+      - "/var/log/app/application.log"
+
+  - name: "Database Server"
+    host: "192.168.1.30"
+    port: 22
+    user: "admin"
+    key_path: "~/.ssh/id_rsa"
+    log_files:
+      - "/var/log/postgresql/postgresql.log"
