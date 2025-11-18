@@ -4,8 +4,8 @@
 *.dll
 *.so
 *.dylib
-dmon
-dlogs
+/dmon
+/dlogs
 
 # Test binary, built with `go test -c`
 *.test
