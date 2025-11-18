@@ -66,27 +66,6 @@ jobs:
         with:
           go-version: '1.23'
 
-      - name: Debug - Show structure
-        run: |
-          echo "=== Current directory ==="
-          pwd
-          echo "=== Directory contents ==="
-          ls -la
-          echo "=== Checking cmd directory ==="
-          if [ -d cmd ]; then
-            ls -la cmd/
-            if [ -d cmd/dmon ]; then
-              ls -la cmd/dmon/
-            else
-              echo "cmd/dmon NOT FOUND"
-            fi
-          else
-            echo "cmd directory NOT FOUND"
-          fi
-          echo "=== Go environment ==="
-          go version
-          go env
-
       - name: Build binary
         env:
           GOOS: ${{ matrix.goos }}
